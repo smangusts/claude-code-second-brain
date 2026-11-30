@@ -1,8 +1,9 @@
-# Graph Report - second-brain-writeup  (2026-09-29)
+# Graph Report - second-brain-writeup  (2026-11-27)
 
 ## Corpus Check
 - 3 files · ~7,506 words
 - Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .pptx 1)
 
 ## Summary
 - 72 nodes · 70 edges · 7 communities
@@ -10,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `660e3787`
+- Built from commit: `72cc5830`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -41,11 +42,11 @@
 ## Communities (7 total, 0 thin omitted)
 
 ### Community 0 - "Накопительный «второй мозг» поверх Claude Code"
-Cohesion: 0.12
+Cohesion: 0.13
 Nodes (15): Архитектура: 4 контура, Время и объём работы, Главный вывод, Зрелость, Как это росло, Контур защиты: правила и хуки, Контур обучения: 8 фаз, Контур памяти: 6 уровней (+7 more)
 
 ### Community 1 - "An accumulative "second brain" on top of Claude Code"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (15): An accumulative "second brain" on top of Claude Code, Architecture: four loops, Bottom line, Honest limitations, How it grew, In one paragraph, Learning loop: eight phases, Maturity (+7 more)
 
 ### Community 2 - "Заложенные принципы"
@@ -68,22 +69,16 @@ Nodes (8): 1. Кто мы и в чём подход, 4. Сводная карт�
 Cohesion: 0.29
 Nodes (7): 2. Как мы росли: хронология, Август — промышленная эксплуатация, Апрель — фундамент: сначала правила, потом код, Июль — выход на сложные предметные области, Июнь — упрочнение: честные метрики, Май — взросление: правило записано ≠ правило выполняется, Сентябрь — масштаб и дисциплина работы с заказчиком
 
-## Knowledge Gaps
-- **62 isolated node(s):** `In one paragraph`, `Scale (snapshot on 17.06.2026, numbers verified)`, `Architecture: four loops`, `1. Zettelkasten: atomic linked knowledge`, `2. Knowledge graph: a directed scale-free network` (+57 more)
-  These have ≤1 connection - possible missing edges or undocumented components.
-
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `An accumulative "second brain" on top of Claude Code` connect `An accumulative "second brain" on top of Claude Code` to `Накопительный «второй мозг» поверх Claude Code`, `Design principles`?**
+- **Why does `An accumulative "second brain" on top of Claude Code` connect `An accumulative "second brain" on top of Claude Code` to `Design principles`?**
   _High betweenness centrality (0.256) - this node is a cross-community bridge._
-- **Why does `Накопительный «второй мозг» поверх Claude Code` connect `Накопительный «второй мозг» поверх Claude Code` to `Заложенные принципы`?**
+- **Should `Накопительный «второй мозг» поверх Claude Code` be split into smaller, more focused modules?**
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Why does `Накопительный «второй мозг» поверх Claude Code` connect `Накопительный «второй мозг» поверх Claude Code` to `An accumulative "second brain" on top of Claude Code`, `Заложенные принципы`?**
   _High betweenness centrality (0.256) - this node is a cross-community bridge._
+- **Should `An accumulative "second brain" on top of Claude Code` be split into smaller, more focused modules?**
+  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
 - **Why does `Инженерная практика с ИИ: полгода, 20+ продуктов, 6 систем в эксплуатации` connect `Инженерная практика с ИИ: полгода, 20+ продуктов, 6 систем в эксплуатации` to `3. Продукты: что сделано, насколько работает, какая сложность`, `2. Как мы росли: хронология`?**
   _High betweenness centrality (0.106) - this node is a cross-community bridge._
-- **What connects `In one paragraph`, `Scale (snapshot on 17.06.2026, numbers verified)`, `Architecture: four loops` to the rest of the system?**
-  _62 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Накопительный «второй мозг» поверх Claude Code` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
-- **Should `An accumulative "second brain" on top of Claude Code` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
